@@ -24,8 +24,8 @@ This is a solution to the [Article preview component challenge on Frontend Mento
 
 ### Links
 
-- Solution URL: (https://github.com/dansuda/huddle-landing-page-with-single-introductory-section-master)
-- Live Site URL: (https://dansuda.github.io/huddle-landing-page-with-single-introductory-section-master)
+- Solution URL: (https://github.com/dansuda/article-preview-component-master)
+- Live Site URL: (https://dansuda.github.io/article-preview-component-master)
 
 ## My process
 
